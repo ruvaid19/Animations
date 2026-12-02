@@ -41,7 +41,7 @@ struct ContentView: View {
         ZStack {
             Rectangle()
                 .fill(.blue)
-                .frame(width: 200 , height: 200)
+                .frame(width: 300 , height: 300)
 
             if isShowingRed {
                 Rectangle()
